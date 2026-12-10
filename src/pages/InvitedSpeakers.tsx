@@ -95,7 +95,7 @@ const InvitedSpeakers = () => {
 {
   name: "Jimmy joseph",
   designation: "Independent researcher",
-  company: "Amazon Web Services (AWS)",
+  company: "",
   experience: "",
   email: "jimsweb@gmail.com",
   conferenceLink: "",
