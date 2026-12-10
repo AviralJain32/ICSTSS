@@ -92,7 +92,18 @@ const InvitedSpeakers = () => {
   country: "",
   city: "",
 },
-
+{
+  name: "Jimmy joseph",
+  designation: "Independent researcher",
+  company: "Amazon Web Services (AWS)",
+  experience: "",
+  email: "jimsweb@gmail.com",
+  conferenceLink: "",
+  areaOfResearch: "",
+  profilePic: "invited-speakers/jimmy-joseph.jpeg",
+  country: "",
+  city: "",
+},
 
 
 ];
